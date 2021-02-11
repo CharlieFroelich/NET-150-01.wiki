@@ -1,4 +1,44 @@
-**NET Lab 1-1: Network Connectivity**
+**Lab 1-1: Network Connectivity**
+
 For what I did in this lab, I tested a series of commands - namely ipconfig, ping, tracert, and nslookup - to learn information about my computer.
-I found the ipconfig and tracert commands useful, and may anticipate seeing more of those in the future.
-At the beginning of the lab, I was asked to use a school-assigned computer that was supposedly handed out to everyone. I suppose that I opted out of receiving the school-assigned computer, because I never got one. So instead of the school-assigned computer, I used my own computer for this assignment instead, which was something I did for last year’s assignments too.
+
+I used the ipconfig command, ping command, tracert command, and nslookup commands in this lab. All four of these were new commands.
+
+For troubleshooting, at the beginning of the lab, I was asked to use a school-assigned computer that was supposedly handed out to everyone. I suppose that I opted out of receiving the school-assigned computer, because I never got one. So instead of the school-assigned computer, I used my own computer for this assignment instead, which was something I did for last year’s assignments too.
+
+_Ipconfig - A command used to find lots of personal info about one’s own computer. One can use it by typing in “ipconfig”, but can also include “/all” at the end to show all the connections that the computer has._
+
+_Ping - Used to test the connectivity of your computer. Can be used by typing “ping” followed by one’s IP address, which can be found using the previous ipconfig command._
+
+_Tracert - Used to report each router encountered in the connection, or rather each hop, between your computer and the website you are trying to connect to. To use it, simply type “tracert” with a URL after it._
+
+_Nslookup - Queries the DNS to obtain the domain name, IP address mapping, or another specified DNS record. DNS stands for Domain Name System. To use the command, type “nslookup” and hit enter. After that, type a URL of your choice._
+
+**Lab 2-1: Intro to Packet Tracer and Deploying/Pinging Devices**
+
+During this lab, I used the Packet Tracer program to set up a model network of PCs and switches by using cables.
+
+In this lab, I only used the ping command. No new commands were learned.
+
+I did not have too much difficulty with this lab, but finding the right window to set up the PCs and switches was not easy. I had to do some searching, and eventually found it on the bottom-left corner of the application.
+
+To deploy workstations and switches in Packet Tracer, one must use the Device-Type Selection Box located at the bottom left corner of the screen. To select a Switch, hit “Network Devices” and then “Switches” below. To access a PC, hit “End Devices” and then “End Devices” below.
+
+Connecting devices with a cable is also done in the Device-Type Selection Box. To connect different devices with a cable, hit “Connections” and then “Connections” below. To attach the first end of a cable, click on the middle of the first device and select a cable service. Then to attach the second end of a cable, click on the middle of the second device and select a cable service that corresponds to the first one you picked.
+
+If one clicks on a Packet Tracer PC with no other tools being “held” by the program, then it will bring you to a new window with new selections specific to that PC. Select “Desktop” at the top of the window, and then the “Command Prompt” icon that appears to access the command-line terminal.
+
+
+**Lab 2-2 - Observing LAN Activity**
+
+In this lab, I used Wireshark to find MAC addresses after initiating the ping command and looking through its packets.
+
+The commands used during this lab were recorded in a previous lab. Specifically, I used “ping” and “ipconfig” for this lab.
+
+For the troubles I had during this lab, I had a lot of troubles. I was very upset with how unclear the directions for Lab 2-2 have been, even after looking through the recorded lectures. I was unable to find the ICMP ping request packet. Supposedly since my address uses ICMPv6, the ICMPv6 packets I found were worded differently than regular ICMP packets would be. I had similar troubles with the ICMPv6 ping response packet. All I could do to get around this was to snip the picture of the approximate location where I thought the IMCPv6 ping request and response packets were.
+
+To find the Ethernet interface, I needed to make sure that all of the addons to Wireshark were installed along with the main program, as otherwise the program could not capture packets. After that, I looked for the tiny line graphs next to each interface listed which show activity, and chose the one with the most activity.
+
+I did use the icmpv6 filter to try to find the ICMP ping request and response packets.
+
+In the middle menu, there is metadata for the selected packet. The second line in there contains the source and destination MAC addresses, labeled by “Src:” and “Dest:” respectively.
