@@ -42,3 +42,21 @@ To find the Ethernet interface, I needed to make sure that all of the addons to 
 I did use the icmpv6 filter to try to find the ICMP ping request and response packets.
 
 In the middle menu, there is metadata for the selected packet. The second line in there contains the source and destination MAC addresses, labeled by “Src:” and “Dest:” respectively.
+
+**Lab 3-1: ARP Observation**
+
+During this lab, I used Wireshark again to learn the structure of ARP packets.
+
+We used the ping command again in this lab, but we also got a first glimpse of what the netsh command can do.
+
+During the lab, I didn’t have many issues, but I did have my VM’s window go black sometimes if I didn’t do anything with it for a long enough time. I could easily fix this by clicking on the window again, though
+
+We can open the Command Prompt as an admin by right-clicking on it in the Start Menu, showing more options, and then clicking “Run as administrator.”
+
+To clear an ARP cache, one should type “netsh interface ip delete arpcache” into the Command Prompt window.
+
+You can filter a packet capture in Wireshark to just ARP packets by typing “arp” into the search bar near the top and pressing the Enter key.
+
+Some things about Wireshark that are good to know is that for the packets captured, the “No.” column displays which packet was captured, ordering from the first packet captured to the last one. Meanwhile, the “Time” column displays when the packet was captured.
+
+_Netsh - A command-line utility that allows one to display or modify the network configuration of one’s computer. Has many different command options, but one highlight is  “netsh interface ip delete arpcache” which will delete the ARP cache, useful when capturing packets._
