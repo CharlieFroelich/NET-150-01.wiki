@@ -60,3 +60,19 @@ You can filter a packet capture in Wireshark to just ARP packets by typing “ar
 Some things about Wireshark that are good to know is that for the packets captured, the “No.” column displays which packet was captured, ordering from the first packet captured to the last one. Meanwhile, the “Time” column displays when the packet was captured.
 
 _Netsh - A command-line utility that allows one to display or modify the network configuration of one’s computer. Has many different command options, but one highlight is  “netsh interface ip delete arpcache” which will delete the ARP cache, useful when capturing packets._
+
+**Lab 3-2: Observing ARP in Packet Tracer**
+
+Today I used Packet Tracer to assign IP addresses and subnet masks to simulated computers, run ping commands between several of those computers and contact CLI to view a table of every computer’s port and MAC address.
+
+I didn’t run into too much trouble today, but I wasn’t really sure how many pings I needed to do to have everything recorded in the CLI table. Just to be safe, I used each computer to ping every computer ported into the switch, one by one.
+
+Today we used the ping command, but also took a look at the arp command, which is a new command. I don’t know much about this command so I will do some research on it.
+
+After selecting a PC, one can assign IP addresses and subnet masks by clicking on Conig, then Fast Ethernet, and then inputting a valid IP address or subnet mask into the IP Configuration section.
+
+To enter admin mode on CLI in Packet Tracer, first check if the prompt says Switch> or Switch#. If it says Switch#, you are already in admin mode. If it says Switch>, you are not currently in admin mode, but you can switch to it by entering “enable” into the prompt.
+
+To view the MAC address table in CLI, you will first need to be in admin mode. Once you are in admin mode you can type “show mac-address-table” into the prompt to view it.
+
+_Arp - A command which performs actions related to the ARP cache. Type “arp -a” to view the current ARP cache. Type “arp -d” to remove the ARP cache’s contents. According to Wikipedia, “An ARP cache is a collection of Address Resolution Protocol entries (mostly dynamic) that are created when an IP address is resolved to a MAC address (so the computer can effectively communicate with the IP address). ... An ARP cache helps the attackers hide behind a fake IP address.”_
