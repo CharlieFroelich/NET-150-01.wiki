@@ -76,3 +76,19 @@ To enter admin mode on CLI in Packet Tracer, first check if the prompt says Swit
 To view the MAC address table in CLI, you will first need to be in admin mode. Once you are in admin mode you can type “show mac-address-table” into the prompt to view it.
 
 _Arp - A command which performs actions related to the ARP cache. Type “arp -a” to view the current ARP cache. Type “arp -d” to remove the ARP cache’s contents. According to Wikipedia, “An ARP cache is a collection of Address Resolution Protocol entries (mostly dynamic) that are created when an IP address is resolved to a MAC address (so the computer can effectively communicate with the IP address). ... An ARP cache helps the attackers hide behind a fake IP address.”_
+
+**Lab 4-1 - Simple Routing Lab (Packet Tracer)**
+
+In this lab, I used Packet Tracer to set up multiple PCs and a multilayer switch, sent a ping from one of the PCs, and watched how the packet changed as it went from PC to PC.
+
+I only used the ping command for this lab. There were no new commands learned during this lab.
+
+I didn't have too many problems with this lab. The only thing I had to check twice was that I was putting the IP addresses and subnet masks in the right fill-out boxes after doing a ping with one PC and not getting any responses.
+
+To set the gateway address for a Packet Tracer workstation, first click on a PC and go to the Config tab. In the list of config categories, choose the one that simply says Settings. Once you mark the Gateway/DNS IPv4 section to be Static, you may put a gateway address in the Gateway fill-out box.
+
+To set the IP addresses and subnet masks on the different interfaces of a multilayer switch, make sure that each PC is connected to a different Ethernet connection port. Back in the multilayer switch's Config section, you can go the respective Ethernet connection ports you used and fill out the different IP addresses and subnet masks there.
+
+To enter simulation mode in Packet Tracer, locate the Simulation panel on the bottom-right of the Packet Tracer menu. From there, you can press the triangle play button to enter simulation mode.
+
+Simulation Mode has several filters for choosing which packets you want it to show or ignore. Edit Filters lets you see only specific types of packets such as ICMP packets, and Show All/None will simply toggle the packet filters on or off.
