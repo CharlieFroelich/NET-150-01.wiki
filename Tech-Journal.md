@@ -92,3 +92,11 @@ To set the IP addresses and subnet masks on the different interfaces of a multil
 To enter simulation mode in Packet Tracer, locate the Simulation panel on the bottom-right of the Packet Tracer menu. From there, you can press the triangle play button to enter simulation mode.
 
 Simulation Mode has several filters for choosing which packets you want it to show or ignore. Edit Filters lets you see only specific types of packets such as ICMP packets, and Show All/None will simply toggle the packet filters on or off.
+
+**Lab 5-1: IP/Subnet Mask Exercises**
+
+In this lab, I took a short quiz to test how well I could identify and convert IP addresses and subnet masks.
+
+Since I was only taking a quiz, there were no commands I used in this lab.
+
+The first section of the quiz asked for me to convert octets into binary numbers, but in reality it was intended for me to convert decimal numbers to binary numbers.
