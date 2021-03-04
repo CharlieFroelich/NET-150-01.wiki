@@ -100,3 +100,5 @@ In this lab, I took a short quiz to test how well I could identify and convert I
 Since I was only taking a quiz, there were no commands I used in this lab.
 
 The first section of the quiz asked for me to convert octets into binary numbers, but in reality it was intended for me to convert decimal numbers to binary numbers.
+
+(NOT DONE YET, NEED LAB QUESTIONS FOR 5-1)
