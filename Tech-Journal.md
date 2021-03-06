@@ -106,3 +106,15 @@ To convert an octet into a binary number, take note that octets use a different 
 To find the network ID and host ID of an IP address, you must first use the first byte of the IP address to figure out what class it belongs to. Class A's first byte is a value between 1 and 127, Class B's first byte is a value between 128 and 191, Class C's is between 192 and 223, Class D's is between 224 and 239, and Class E's is between 240 and 255. Each class uses a specific amount of itself to determine the network Id and the host ID. Class A uses only the first byte for the network ID, and the other three bytes for the host ID. Class B uses the first two bytes for the network ID, and the other two bytes for the host ID. Class C uses then first three bytes for the network ID, and only the last byte for the host ID. Class D and E use all four bytes for the network ID, and as a result cannot be used by hosts.
 
 To create a subnet ID within an IP address, you'll first need to convert the IP address into binary notation in order to find the subnet mask. Then you will need to perform what is called a bit-wise AND operation on the IP address and subnet mask. For each pair of bits of order-identical bits between the IP address and subnet mask, if BOTH of their digits are a 1, then write a 1 down. Otherwise, write a 0 instead. Next, find the host range. The host ID part of the IP address defines the host range, where the first hose is identified by all 0s and a 1, the last host is identified by all 1s and a 0, and the broadcast address is all 1s. Lastly, one can calculate the total number of subnets and hosts per subnet by using the counting range of the subnet and the counting range of the host.
+
+**Lab 5-2: Subnetting Charts**
+
+In this lab, I took a short quiz on creating subnet addresses and finding the host ranges for those subnets.
+
+Since this was a quiz lab, I didn't use any commands.
+
+Before the first quiz attempt I didn't understand subnet creation very well, so I got next to no points on the quiz. So I looked at some external sources before attempting the quiz again, and retried the quiz after I got a better understanding of how to create subnets and find their host ranges.
+
+To subnet a network, I would first get the IP address of the network. Then I would perform a bit-wise AND operation on the IP address and subnet mask to find the subnet address.
+
+The host range and the broadcast address can both be found with the same steps. I would line up the subnet mask and the subnet address, and then (assuming it was a Class C IP address) use the first 5 bits of the last byte of the subnet address as the subnet bits. We find the first host as all 0s and a 1, and the last host as all 1s and a 0, and these two hosts define the boundaries of the host range. The broadcast address is all 1s.
