@@ -118,3 +118,13 @@ Before the first quiz attempt I didn't understand subnet creation very well, so 
 To subnet a network, I would first get the IP address of the network. Then I would perform a bit-wise AND operation on the IP address and subnet mask to find the subnet address.
 
 The host range and the broadcast address can both be found with the same steps. I would line up the subnet mask and the subnet address, and then (assuming it was a Class C IP address) use the first 5 bits of the last byte of the subnet address as the subnet bits. We find the first host as all 0s and a 1, and the last host as all 1s and a 0, and these two hosts define the boundaries of the host range. The broadcast address is all 1s.
+
+**Lab 6-1: Simple Subnet Design**
+
+During this lab, I learned about how the specifics of subnet creation worked.
+
+It was a quiz lab, so I didn't use any commands for this lab.
+
+I was not very troubled or confused during this lab. The only thing I had to figure out were how many bits on a subnet ID needed to be used for each subnet.
+
+If I need to support X equal-sized subnets, I will need X/2 bits in my subnet ID's host ID area to represent them. The bits are arranged at the end For example, if I need to make 2 subnets, I only need 4 bits to express them.
