@@ -128,3 +128,11 @@ It was a quiz lab, so I didn't use any commands for this lab.
 I was not very troubled or confused during this lab. The only thing I had to figure out were how many bits on a subnet ID needed to be used for each subnet.
 
 If I need to support X equal-sized subnets, I will need X/2 bits in my subnet ID's host ID area to represent them. The bits are arranged at the end For example, if I need to make 2 subnets, I only need 4 bits to express them.
+
+**Lab 6-2: Subnetting in Packet Tracer**
+
+In this lab, I gained a better understanding of how subnets worked in Packet Tracer.
+
+The only command I used in this lab was the ping command, which behaved the same as it did previously.
+
+During this lab I had some issues with getting the switches connected to the router, and some more issues later with pinging from one subnet to another. After some toiling with the program, I got help from the course professor. For the switches to connect to the router, I needed to set their Port Status to “On”. To get the subnets to ping each other, I had the IP addresses and subnet masks all correct but needed to add default gateways to the PCs.
