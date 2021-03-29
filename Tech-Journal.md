@@ -136,3 +136,11 @@ In this lab, I gained a better understanding of how subnets worked in Packet Tra
 The only command I used in this lab was the ping command, which behaved the same as it did previously.
 
 During this lab I had some issues with getting the switches connected to the router, and some more issues later with pinging from one subnet to another. After some toiling with the program, I got help from the course professor. For the switches to connect to the router, I needed to set their Port Status to “On”. To get the subnets to ping each other, I had the IP addresses and subnet masks all correct but needed to add default gateways to the PCs.
+
+**Lab 7-1: Tracing Routes**
+
+In this lab, I learned about how route tracing changes when using different source addresses, host addresses, and methods of route tracing.
+
+The tracert command was used in this lab. In addition, the ping command was used.
+
+The only problem I had with the lab was that I forgot to come back to it and ended up finishing it two weeks after the due date. Because of this I had to look over the lab's instructions again before answering the remaining questions.
