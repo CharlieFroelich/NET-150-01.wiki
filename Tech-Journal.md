@@ -144,3 +144,11 @@ In this lab, I learned about how route tracing changes when using different sour
 The tracert command was used in this lab. In addition, the ping command was used.
 
 The only problem I had with the lab was that I forgot to come back to it and ended up finishing it two weeks after the due date. Because of this I had to look over the lab's instructions again before answering the remaining questions.
+
+**Lab 9-1: Packet Tracer: Static Routing**
+
+In this lab, I used Packet Tracer to practice static routing between a network of 3 subnets.
+
+I did not learn any new command line commands today, but I did use the ping command in command line, and I also used the enable, config t and show ip route CLI commands.
+
+I did not have any real difficulty with this lab. I just had to take a moment to read everything in the lab correctly and I was good to go.
