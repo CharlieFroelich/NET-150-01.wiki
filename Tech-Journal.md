@@ -166,3 +166,13 @@ To create a VLAN on a switch, first one needs to set up an access port from whic
 To set up an access port, each VLAN needs its own number recorded on the access port’s VLAN database. Then, one must add the correct VLAN number to the connected PCs in the connection between the switch and its PCs.
 
 To set up a trunk port, the numbers assigned for each VLAN need to be marked as being used on the interface of the connections that will be using. Then, one must add ALL of the VLANs on the switches to be used by that trunk port, in the connection between a switch and another switch.
+
+**Lab 11-2: VLANs in Packet Tracer Part 2**
+
+In this lab, I set up a router to a VLAN and switch to allow pinging between PCs of different VLANs.
+
+The only command line command I used in this lab was the ping command, but I used several CLI commands. Those include ---
+
+I had some difficulty with this lab, as following the instructions didn’t quite result in a ping, but I am proud to say this was the first lab in a long time that I managed to troubleshoot myself and figure out the answer to on my own. It’s honestly really reaffirming for my understanding of the NET-150 class. The first thing I did was to register the three VLANs in the VLAN database of the router. Then I checked the Ethernet 0/4 trunk port connection to make sure that the newly added VLANs were being recognized. After that, I made the default gateway address for the router, which was 192.168.0.1. The last thing I had to do assign that default gateway address to every one of the PCs contained in the VLANs.
+
+In order for devices on different VLANs to ping each other, they will need a connecter router, and that connected router must get the proper router treatment that most networks get. That is to say that the router must be hooked up to a switch, the router must have its default gateway determined and assigned, and that every PC on the network - including those contained by the VLAN that only need trunk and access ports to ping others on the VLAN - should have the default gateway assigned to it. In addition to this process, the router’s VLAN database should be updated to include each of the VLANs.
