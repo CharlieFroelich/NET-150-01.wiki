@@ -153,7 +153,7 @@ I did not learn any new command line commands today, but I did use the ping comm
 
 I did not have any real difficulty with this lab. I just had to take a moment to read everything in the lab correctly and I was good to go.
 
-**Lab 1-1: VLANs in Packet Tracer Part 1**
+**Lab 11-1: VLANs in Packet Tracer Part 1**
 
 In this journal, I set up a bunch of VLANs and sent pings between members of the same VLAN across switches.
 
