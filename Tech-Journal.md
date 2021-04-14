@@ -152,3 +152,17 @@ In this lab, I used Packet Tracer to practice static routing between a network o
 I did not learn any new command line commands today, but I did use the ping command in command line, and I also used the enable, config t and show ip route CLI commands.
 
 I did not have any real difficulty with this lab. I just had to take a moment to read everything in the lab correctly and I was good to go.
+
+**Lab 1-1: VLANs in Packet Tracer Part 1**
+
+In this journal, I set up a bunch of VLANs and sent pings between members of the same VLAN across switches.
+
+The only command I used in this lab was the ping command.
+
+I’m happy to report that I didn’t experience any trouble at all doing this lab. I think this was because the instructions were very well outlined, with small important details like using both Gigabit 0/1 and Gigabit 0/2 for the second switch clearing up confusion I would have likely had otherwise.
+
+To create a VLAN on a switch, first one needs to set up an access port from which every VLAN on the switch will be connected. If there are other switches from which the VLAN will also operate (likely the case since this is kind of the point of using VLANs) then one needs to connect each switch with a trunk port.
+
+To set up an access port, each VLAN needs its own number recorded on the access port’s VLAN database. Then, one must add the correct VLAN number to the connected PCs in the connection between the switch and its PCs.
+
+To set up a trunk port, the numbers assigned for each VLAN need to be marked as being used on the interface of the connections that will be using. Then, one must add ALL of the VLANs on the switches to be used by that trunk port, in the connection between a switch and another switch.
