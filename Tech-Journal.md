@@ -153,6 +153,16 @@ I did not learn any new command line commands today, but I did use the ping comm
 
 I did not have any real difficulty with this lab. I just had to take a moment to read everything in the lab correctly and I was good to go.
 
+**Lab 10-2: Rip Routing - Packet Tracer 2**
+
+In this lab, I used rip routing to configure two routers and multiple subnets.
+
+As well as the ping command, I used the router rip CLI command and some of its associated CLI commands in this lab.
+
+I had some difficulty figuring out what a good forwarding table would look like for this lab. I found out that it was in the class resources. After that, it was trial and error trying to use the right IPs with rip routing, and trying to find the correct gateway addresses and subnet addresses.
+
+To view the routes in a router's routing table, one should go into the CLI console, type "exit" until the CLI is at its base permissions, and type in "show ip route". The routes connected will all reveal themselves in the console's response.
+
 **Lab 11-1: VLANs in Packet Tracer Part 1**
 
 In this journal, I set up a bunch of VLANs and sent pings between members of the same VLAN across switches.
