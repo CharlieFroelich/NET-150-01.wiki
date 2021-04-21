@@ -153,6 +153,22 @@ I did not learn any new command line commands today, but I did use the ping comm
 
 I did not have any real difficulty with this lab. I just had to take a moment to read everything in the lab correctly and I was good to go.
 
+**Lab 10-1 Packet Tracer - RIP Lab**
+
+In this lab, I set up rip routing between three routers, and used Simulation Mode to watch and understand the packets being sent between the routers.
+
+I used the ping command to test connectivity for this lab, but more importantly I used the CLI router rip, and its associated commands.
+
+I didn’t have much trouble with this lab. I was a little confused about which network address each router was using, though, because I didn’t seem to have used the right ones for each router at first. I fixed that quickly and the rest of the lab was fine.
+
+To enable RIPv2 on a router, go into the CLI console, and type “router rip” when you are in the config mode. Then, type “version 2”.
+
+A RIP-enabled router should advertise both its own network and the network it is sending the packet to.
+
+The “network” command is used to advertise a network, just after inputting “router rip” and “version 2”.
+
+To view the PDU details of a packet in Simulation Mode, click on the packet to open up the details menu. The PDU tab is the second tab on the top of the new window.
+
 **Lab 10-2: Rip Routing - Packet Tracer 2**
 
 In this lab, I used rip routing to configure two routers and multiple subnets.
